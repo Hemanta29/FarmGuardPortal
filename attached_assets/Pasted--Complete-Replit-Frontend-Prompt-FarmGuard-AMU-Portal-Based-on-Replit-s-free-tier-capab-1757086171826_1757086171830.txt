@@ -1,0 +1,625 @@
+# 🎨 **Complete Replit Frontend Prompt - FarmGuard AMU Portal**
+
+Based on Replit's free tier capabilities, here's your comprehensive frontend development prompt:
+
+***
+
+## 📋 **REPLIT FRONTEND PROJECT PROMPT**
+
+```
+Create a sophisticated, multi-page frontend web application called "FarmGuard AMU Portal" - a Digital Farm Management System for Monitoring Antimicrobial Usage (AMU) and Maximum Residue Limits (MRL) in Livestock. Build this as a complete frontend-only application with simulated backend functionality using local storage and mock data.
+
+## 🎯 PROJECT OVERVIEW
+Develop an award-winning frontend application for Smart India Hackathon (SIH) 2025 that showcases advanced UI/UX design, responsive functionality, and innovative features while staying within Replit's free tier limitations.
+
+## 🏗️ TECHNICAL ARCHITECTURE (Frontend-Only)
+
+### Tech Stack:
+- HTML5 with semantic structure
+- CSS3 with advanced animations and transitions
+- Vanilla JavaScript (ES6+) with modern patterns
+- Local Storage for data persistence
+- Web APIs (Camera, Geolocation, Speech)
+- Progressive Web App (PWA) capabilities
+- Chart.js for advanced data visualizations
+- QR Code.js for QR generation/scanning
+- Intersection Observer for performance
+- Service Worker for offline functionality
+
+### Performance Optimizations:
+- CSS Grid and Flexbox for layouts
+- Lazy loading for images and components
+- Debounced search and input handling
+- Efficient DOM manipulation
+- CSS custom properties for theming
+- Minified and compressed assets
+
+## 📱 COMPLETE PAGE STRUCTURE
+
+### 1. Login/Authentication Pages
+- **login.html**: Role-based login (Farmer/Veterinarian/Regulator)
+- **register.html**: User registration with form validation
+- **forgot-password.html**: Password recovery interface
+
+### 2. Dashboard Pages (Role-based)
+- **farmer-dashboard.html**: Farm overview, alerts, quick actions
+- **vet-dashboard.html**: Patient monitoring, prescription management
+- **regulator-dashboard.html**: Compliance monitoring, analytics
+
+### 3. Farm Management Pages
+- **farms.html**: Farm listing and management
+- **farm-details.html**: Individual farm overview
+- **add-farm.html**: Farm registration form
+- **animals.html**: Animal inventory management
+- **animal-details.html**: Individual animal profile
+- **add-animal.html**: Animal registration with QR generation
+
+### 4. Treatment & AMU Pages
+- **treatments.html**: Treatment history and management
+- **add-treatment.html**: Treatment recording with AI suggestions
+- **drug-database.html**: Comprehensive drug information
+- **dosage-calculator.html**: AI-powered dosage recommendations
+- **batch-treatment.html**: Multiple animal treatment logging
+
+### 5. Compliance & MRL Pages
+- **compliance-dashboard.html**: MRL compliance overview
+- **withdrawal-calendar.html**: Interactive calendar view
+- **alerts.html**: Real-time alert management
+- **mrl-checker.html**: Individual animal MRL status
+- **violation-tracker.html**: Compliance violation monitoring
+
+### 6. Analytics & Reports Pages
+- **analytics.html**: Advanced data visualization
+- **reports.html**: Comprehensive report generation
+- **trends.html**: AMU trend analysis
+- **comparison.html**: Farm/region comparison tools
+- **export.html**: Data export and sharing
+
+### 7. Innovation Feature Pages
+- **qr-scanner.html**: Animal QR code scanning interface
+- **voice-assistant.html**: Voice-controlled data entry
+- **blockchain-audit.html**: Audit trail visualization
+- **ai-insights.html**: ML-powered recommendations
+- **mobile-sync.html**: Offline synchronization status
+
+### 8. Utility Pages
+- **profile.html**: User profile management
+- **settings.html**: Application preferences
+- **help.html**: User guide and tutorials
+- **about.html**: Application information
+- **contact.html**: Support and feedback
+
+## 🎨 ADVANCED UI/UX FEATURES
+
+### Design System:
+```
+/* Color Palette */
+--primary-green: #2D8A47;
+--secondary-blue: #1E88E5; 
+--accent-orange: #FF9800;
+--danger-red: #F44336;
+--warning-amber: #FFC107;
+--success-teal: #00BCD4;
+
+/* Typography Scale */
+--font-display: 'Poppins', sans-serif;
+--font-body: 'Inter', sans-serif;
+--font-mono: 'JetBrains Mono', monospace;
+
+/* Spacing System */
+--space-xs: 0.25rem;
+--space-sm: 0.5rem;
+--space-md: 1rem;
+--space-lg: 1.5rem;
+--space-xl: 2rem;
+--space-2xl: 3rem;
+
+/* Animation Tokens */
+--transition-fast: 150ms ease-out;
+--transition-base: 300ms ease-out;
+--transition-slow: 500ms ease-out;
+```
+
+### Advanced Components:
+1. **Smart Navigation**: Context-aware navigation with breadcrumbs
+2. **Interactive Charts**: Real-time updating visualizations
+3. **Modal System**: Reusable modal components with animations
+4. **Card Components**: Information display with hover effects
+5. **Form Components**: Advanced form validation and UX
+6. **Alert System**: Toast notifications with animations
+7. **Loading States**: Skeleton screens and progress indicators
+8. **Empty States**: Engaging empty state illustrations
+9. **Search Interface**: Advanced filtering and search
+10. **Calendar Widget**: Interactive date/time selection
+
+### Responsive Design Features:
+- Mobile-first approach with breakpoints (320px, 768px, 1024px, 1440px)
+- Touch-optimized interfaces for mobile devices
+- Adaptive layouts that work on all screen sizes
+- Gesture support (swipe, pinch, tap)
+- Keyboard navigation accessibility
+- Screen reader compatibility
+
+## 📊 MOCK DATA STRUCTURE
+
+### Comprehensive Sample Data:
+```
+const mockData = {
+  users: [
+    {
+      id: 'user001',
+      name: 'Rajesh Kumar',
+      email: 'rajesh@greenvalley.com',
+      role: 'farmer',
+      avatar: 'farmer-avatar.jpg',
+      phone: '+91 9876543210',
+      farms: ['farm001'],
+      joinDate: '2023-01-15',
+      lastLogin: '2025-09-05T14:30:00Z'
+    },
+    // ... more users
+  ],
+  
+  farms: [
+    {
+      id: 'farm001',
+      name: 'Green Valley Dairy Farm',
+      location: { 
+        address: 'Pune, Maharashtra, India',
+        coordinates: { lat: 18.5204, lng: 73.8567 }
+      },
+      type: 'Dairy',
+      size: '150 acres',
+      established: '2015',
+      license: 'MH-DAI-2023-001',
+      owner: 'user001',
+      animals: {
+        cattle: 85,
+        goats: 25,
+        sheep: 0,
+        poultry: 0
+      },
+      totalAnimals: 110,
+      complianceScore: 95,
+      lastInspection: '2025-08-15',
+      certifications: ['Organic', 'FSSAI'],
+      contact: {
+        phone: '+91 9876543210',
+        email: 'contact@greenvalley.com'
+      }
+    },
+    // ... more farms
+  ],
+  
+  animals: [
+    {
+      id: 'COW001',
+      farmId: 'farm001',
+      name: 'Ganga',
+      type: 'Cattle',
+      breed: 'Holstein Friesian',
+      age: '3 years 2 months',
+      weight: 450,
+      gender: 'Female',
+      birthDate: '2022-05-15',
+      qrCode: 'QR-COW001-2024',
+      rfidTag: 'RFID-COW001',
+      status: 'Active',
+      healthStatus: 'Healthy',
+      lastTreatment: '2024-08-15',
+      complianceStatus: 'Safe',
+      withdrawalDate: null,
+      milkProduction: {
+        daily: 25,
+        monthly: 750,
+        lactationCycle: 2
+      },
+      vaccinations: [
+        {
+          vaccine: 'FMD',
+          date: '2025-03-15',
+          nextDue: '2025-09-15'
+        }
+      ],
+      treatments: ['TRT001'],
+      image: 'cow001.jpg'
+    },
+    // ... more animals
+  ],
+  
+  treatments: [
+    {
+      id: 'TRT001',
+      animalId: 'COW001',
+      farmId: 'farm001',
+      date: '2024-08-15T09:30:00Z',
+      drugName: 'Amoxicillin',
+      drugId: 'DRUG001',
+      dosage: '15mg/kg',
+      route: 'Intramuscular',
+      duration: '5 days',
+      frequency: 'Once daily',
+      reason: 'Mastitis',
+      symptoms: ['Swelling', 'Heat', 'Pain in udder'],
+      veterinarian: {
+        id: 'vet001',
+        name: 'Dr. Anil Verma',
+        license: 'VET-MH-2020-156'
+      },
+      withdrawalPeriod: 7,
+      safeDate: '2024-08-22T09:30:00Z',
+      complianceStatus: 'Completed',
+      cost: 350,
+      notes: 'Monitor for improvement daily',
+      followUpDate: '2024-08-18',
+      images: ['treatment001.jpg'],
+      approved: true,
+      blockchainHash: 'abc123def456...'
+    },
+    // ... more treatments
+  ],
+  
+  drugs: [
+    {
+      id: 'DRUG001',
+      name: 'Amoxicillin',
+      genericName: 'Amoxicillin Trihydrate',
+      category: 'Beta-lactam Antibiotic',
+      manufacturer: 'VetPharma India Ltd',
+      batchNumber: 'AMX2024001',
+      expiryDate: '2026-12-31',
+      mrlLimit: 0.05,
+      unit: 'mg/kg',
+      withdrawalPeriods: {
+        cattle: { milk: 7, meat: 14 },
+        goats: { milk: 5, meat: 10 },
+        poultry: { eggs: 3, meat: 7 }
+      },
+      dosageRange: {
+        cattle: { min: 10, max: 20, unit: 'mg/kg' },
+        goats: { min: 10, max: 15, unit: 'mg/kg' },
+        poultry: { min: 20, max: 30, unit: 'mg/kg' }
+      },
+      sideEffects: ['Allergic reactions', 'GI disturbances'],
+      contraindications: ['Penicillin allergy'],
+      storage: 'Store below 25°C, protect from light',
+      price: 45.50,
+      prescriptionRequired: true
+    },
+    // ... more drugs
+  ]
+};
+```
+
+## 🚀 ADVANCED FUNCTIONALITY IMPLEMENTATION
+
+### 1. Smart Dashboard Features:
+```
+// Real-time KPI calculations
+function calculateKPIs() {
+  return {
+    totalAnimals: mockData.animals.length,
+    activeAlerts: mockData.alerts.filter(a => a.status === 'active').length,
+    complianceRate: calculateComplianceRate(),
+    pendingWithdrawals: getPendingWithdrawals(),
+    monthlyTreatments: getMonthlyTreatmentCount(),
+    costSavings: calculateCostSavings()
+  };
+}
+
+// Interactive chart implementations
+function renderAMUTrendChart() {
+  // Chart.js implementation with real-time updates
+}
+
+function renderComplianceHeatmap() {
+  // Heatmap visualization of farm compliance
+}
+```
+
+### 2. AI-Powered Features (Simulated):
+```
+// Smart dosage calculator
+function calculateOptimalDosage(animalId, drugId) {
+  const animal = getAnimal(animalId);
+  const drug = getDrug(drugId);
+  
+  // AI simulation logic
+  const baseDosage = drug.dosageRange[animal.type];
+  const adjustedDosage = baseDosage * (animal.weight / 100);
+  
+  return {
+    recommendedDose: adjustedDosage,
+    confidence: 95,
+    alternatives: getAlternativeTreatments(drugId),
+    warnings: checkDrugInteractions(animalId, drugId)
+  };
+}
+
+// Predictive analytics
+function predictComplianceRisk(farmId) {
+  // Machine learning simulation
+  return {
+    riskScore: 15,
+    factors: ['Recent treatment increase', 'Withdrawal period overlaps'],
+    recommendations: ['Extend withdrawal periods', 'Alternative drugs']
+  };
+}
+```
+
+### 3. QR Code Integration:
+```
+// QR Code generation and scanning
+function generateAnimalQR(animalId) {
+  const qrData = {
+    id: animalId,
+    farm: animals[animalId].farmId,
+    type: animals[animalId].type,
+    url: `${window.location.origin}/animal-details.html?id=${animalId}`
+  };
+  
+  QRCode.toCanvas(document.getElementById('qr-canvas'), JSON.stringify(qrData));
+}
+
+// Camera API integration for QR scanning
+async function startQRScanner() {
+  const video = document.getElementById('video');
+  const stream = await navigator.mediaDevices.getUserMedia({ video: true });
+  video.srcObject = stream;
+}
+```
+
+### 4. Voice Assistant Integration:
+```
+// Web Speech API implementation
+function initVoiceCommands() {
+  const recognition = new webkitSpeechRecognition();
+  recognition.lang = 'en-IN';
+  recognition.continuous = true;
+  
+  recognition.onresult = function(event) {
+    const command = event.results[event.results.length - 1].transcript;
+    processVoiceCommand(command);
+  };
+}
+
+function processVoiceCommand(command) {
+  if (command.includes('add treatment')) {
+    navigateToPage('add-treatment.html');
+    speakResponse('Opening treatment form');
+  }
+  // More voice commands...
+}
+```
+
+### 5. Offline Functionality:
+```
+// Service Worker for offline support
+self.addEventListener('install', function(event) {
+  event.waitUntil(
+    caches.open('farmguard-v1').then(function(cache) {
+      return cache.addAll([
+        '/',
+        '/farmer-dashboard.html',
+        '/animals.html',
+        '/treatments.html',
+        '/css/style.css',
+        '/js/app.js'
+      ]);
+    })
+  );
+});
+
+// Local Storage sync
+function syncOfflineData() {
+  const offlineData = JSON.parse(localStorage.getItem('offlineChanges')) || [];
+  // Simulate server sync
+  offlineData.forEach(change => processChange(change));
+  localStorage.removeItem('offlineChanges');
+}
+```
+
+## 🎭 ADVANCED ANIMATIONS & INTERACTIONS
+
+### CSS Animations:
+```
+/* Page transitions */
+.page-transition {
+  animation: slideInFromRight 0.3s ease-out;
+}
+
+@keyframes slideInFromRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Loading animations */
+.skeleton-loader {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+/* Hover effects */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+/* Success animations */
+.success-check {
+  animation: successPulse 0.6s ease-out;
+}
+```
+
+### JavaScript Interactions:
+```
+// Smooth scrolling and intersection observers
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('animate-in');
+    }
+  });
+}, observerOptions);
+
+// Drag and drop functionality
+function initDragAndDrop() {
+  const draggables = document.querySelectorAll('[draggable="true"]');
+  draggables.forEach(draggable => {
+    draggable.addEventListener('dragstart', handleDragStart);
+    draggable.addEventListener('dragend', handleDragEnd);
+  });
+}
+```
+
+## 📱 MOBILE-FIRST RESPONSIVE FEATURES
+
+### Touch Gestures:
+```
+// Touch gesture handling
+let touchStartX, touchStartY;
+
+document.addEventListener('touchstart', (e) => {
+  touchStartX = e.touches.clientX;
+  touchStartY = e.touches.clientY;
+});
+
+document.addEventListener('touchend', (e) => {
+  const touchEndX = e.changedTouches.clientX;
+  const touchEndY = e.changedTouches.clientY;
+  
+  const diffX = touchStartX - touchEndX;
+  const diffY = touchStartY - touchEndY;
+  
+  if (Math.abs(diffX) > Math.abs(diffY)) {
+    if (diffX > 50) {
+      // Swipe left
+      navigateToNextPage();
+    } else if (diffX < -50) {
+      // Swipe right
+      navigateToPreviousPage();
+    }
+  }
+});
+```
+
+### Responsive Breakpoints:
+```
+/* Mobile First Approach */
+.container { width: 100%; padding: 1rem; }
+
+/* Tablet */
+@media (min-width: 768px) {
+  .container { max-width: 750px; margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .container { max-width: 1200px; }
+  .grid { grid-template-columns: repeat(3, 1fr); }
+  .sidebar { display: block; }
+}
+
+/* Large Desktop */
+@media (min-width: 1440px) {
+  .container { max-width: 1400px; }
+  .grid { grid-template-columns: repeat(4, 1fr); }
+}
+```
+
+## 🎯 IMPLEMENTATION TIMELINE
+
+### Phase 1 (Hours 1-8): Foundation
+- Set up HTML5 structure for all pages
+- Implement CSS design system and variables
+- Create basic navigation and routing
+- Set up local storage data management
+
+### Phase 2 (Hours 9-16): Core Pages
+- Build dashboard pages with interactive widgets
+- Implement farm and animal management pages
+- Create treatment logging interfaces
+- Add form validation and user feedback
+
+### Phase 3 (Hours 17-24): Advanced Features
+- Integrate Chart.js visualizations
+- Implement QR code generation/scanning
+- Add voice command functionality
+- Create offline synchronization
+
+### Phase 4 (Hours 25-30): Polish & Innovation
+- Advanced animations and transitions
+- Mobile gesture support
+- PWA implementation
+- Performance optimizations
+
+### Phase 5 (Hours 31-36): Final Testing
+- Cross-browser compatibility testing
+- Mobile device testing
+- Accessibility improvements
+- Demo preparation and documentation
+
+## 🏆 SUCCESS METRICS
+
+### Functionality Checklist:
+✅ 20+ responsive pages with smooth navigation
+✅ Role-based dashboards with real-time data
+✅ Interactive charts and data visualizations  
+✅ QR code generation and scanning simulation
+✅ Voice command integration
+✅ Offline functionality with local storage
+✅ Advanced animations and micro-interactions
+✅ Mobile-first responsive design
+✅ PWA capabilities
+✅ Accessibility compliance (WCAG 2.1)
+
+### Performance Targets:
+- First Contentful Paint: < 1.5 seconds
+- Largest Contentful Paint: < 2.5 seconds
+- Cumulative Layout Shift: < 0.1
+- Mobile PageSpeed Score: > 90
+- Desktop PageSpeed Score: > 95
+
+Create a visually stunning, feature-rich frontend application that demonstrates cutting-edge web development skills while showcasing all the innovative features needed to win the Smart India Hackathon competition. Focus on exceptional user experience, smooth animations, and mobile-first responsive design.
+```
+
+***
+
+## 🚀 **Replit-Specific Optimization Strategy**
+
+### **File Organization:**
+```
+/
+├── index.html (Landing/Login)
+├── pages/
+│   ├── dashboards/
+│   ├── farm-management/
+│   ├── treatments/
+│   ├── compliance/
+│   └── analytics/
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   └── icons/
+├── data/
+│   └── mock-data.js
+└── service-worker.js
+```
+
+### **Free Tier Maximization:**
+- **No Backend Required**: Pure frontend with local storage
+- **CDN Resources**: External libraries to save space
+- **Optimized Assets**: Compressed images and minified code
+- **Efficient Caching**: Smart service worker implementation
+- **Progressive Loading**: Lazy load non-critical resources
+
+This comprehensive frontend will create an impressive, hackathon-winning application that showcases advanced web development skills while staying within Replit's free tier limitations! 🎨🚀
