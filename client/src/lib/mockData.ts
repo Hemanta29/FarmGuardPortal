@@ -98,9 +98,9 @@ export interface Drug {
   mrlLimit: number;
   unit: string;
   withdrawalPeriods: {
-    cattle: { milk: number; meat: number };
-    goats: { milk: number; meat: number };
-    poultry: { eggs: number; meat: number };
+    cattle: { milk: number; meat: number; eggs?: number };
+    goats: { milk: number; meat: number; eggs?: number };
+    poultry: { eggs: number; meat: number; milk?: number };
   };
   dosageRange: {
     cattle: { min: number; max: number; unit: string };
